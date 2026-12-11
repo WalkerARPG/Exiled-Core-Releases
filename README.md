@@ -4,9 +4,9 @@ This public repository is reserved for **official Exiled Core application distri
 
 ## Release status
 
-**0.4.7 stable (CP-04) is approved for public distribution.** [Download the official installer](https://github.com/WalkerARPG/Exiled-Core-Releases/releases/tag/v0.4.7).
+**0.4.8 stable (build #125) is approved for public distribution.** [Download the official installer](https://github.com/WalkerARPG/Exiled-Core-Releases/releases/tag/v0.4.8).
 
-The owner verified Windows installation, data preservation and Defender acceptance and authorized distribution with inherited dependency and packaging findings outstanding. The signed production manifest is published; live version-to-version updater acceptance remains pending. Installer SHA-256: `4d9036a64be298941085e7bbc2b1ce5a0e0aae492e9d896270e7e614b1820132`.
+The owner verified Windows installation, Overlay Selector movement, Favorites and custom Regex preset persistence, and confirmed security acceptance. The signed production manifest is published; live 0.4.7-to-0.4.8 updater acceptance remains pending. Installer SHA-256: `745ea8e9e7826b2bcfdc71ba5f1da374fa57e6e9f174b748065562415d3de45c` (123098435 bytes). Source commit: `914d36d0962557512fde0baf1a3603723598e040`.
 
 ## Verification
 
